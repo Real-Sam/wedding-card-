@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Wedding Invitation",
+  "description": "Premium luxury digital wedding invitation for Riya Jain and Vaibhav Jain, featuring animated envelope, countdown timer, romantic timeline, gallery, and interactive RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
